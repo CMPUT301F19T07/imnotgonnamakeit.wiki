@@ -1,4 +1,4 @@
-# ***Glossary***
+# Glossary
 User: A person who uses the application. Each user has a unique username and email required when they sign up. 
 Mood: A collection of fields which together describe how the user is currently feeling. A Mood consists of the current date and time, mandatory emotional state, and optional addition of a reason, social state, Mood Location and Mood Photo.  
 Emotional State: A display of how the user is feeling and is chosen by the user from a limited set of emotions (displayed via emoticons). This is a mandatory field. 
@@ -19,7 +19,7 @@ Sign In: the process of signing in an existing account with their unique Usernam
 Sign Up: the process of creating a new User Account. Once User sign Up, User can Sign In. 
 
 
-***License***
+# License
 imnotgonnamakeit: tracking your moods, and sharing with your friends!
  Copyright (C) 2019  CMPUT301F19T07
 
@@ -30,13 +30,13 @@ This program is distributed in the hope that it will be useful, but WITHOUT ANY 
 You should have received a copy of the GNU General Public License along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
 
-***Information***
-*Useful Reference:*
+# Information
+## Useful Reference:
 [CMPUT301F18T07/TheIrisProject] https://github.com/CMPUT301F18T07/TheIrisProject
 [CMPUT301F17T29/HabitUp] https://github.com/CMPUT301F17T29/HabitUp
 This info will be updated as the progress of this project
 
-*Competitive Product(s):*
+## Competitive Product(s):
 iMoodJournal [https://www.imoodjournal.com/]
 This beautiful app is an ultimate mood journal, personal diary and charting tool. It will help you discover causes of your ups and downs, and get surprising insights into yourself!  -- Google Play/Apple Store
 
