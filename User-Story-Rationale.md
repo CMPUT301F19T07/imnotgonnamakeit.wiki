@@ -50,7 +50,7 @@ US 05.02.01
 <br/>As a participant, I want to grant another participant permission to follow my most recent mood event **because I want to share my moods with certain people.**
 
 US 05.03.01
-<br/>As a participant, I want to view as a list the most recent mood events of the other participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first) **because I want to be able to see the most recent moods of the people I'm following.**
+<br/>As a participant, I want to view as a list the most recent mood events of the other participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first) **because I want to be able to see how the people I am following have been feeling recently.**
 
 ### Geolocation and Maps
 
