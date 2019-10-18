@@ -32,13 +32,13 @@ You should have received a copy of the GNU General Public License along with thi
 
 # Information
 ## Useful Reference:
-[CMPUT301F18T07/TheIrisProject](https://github.com/CMPUT301F18T07/TheIrisProject)
-[CMPUT301F17T29/HabitUp](https://github.com/CMPUT301F17T29/HabitUp)
-This info will be updated as the progress of this project
+* [CMPUT301F18T07/TheIrisProject](https://github.com/CMPUT301F18T07/TheIrisProject)
+* [CMPUT301F17T29/HabitUp](https://github.com/CMPUT301F17T29/HabitUp)
+* This info will be updated as the progress of this project
 
 ## Competitive Product(s):
 [iMoodJournal](https://www.imoodjournal.com/)
-This beautiful app is an ultimate mood journal, personal diary and charting tool. It will help you discover causes of your ups and downs, and get surprising insights into yourself!  -- Google Play/Apple Store
+> This beautiful app is an ultimate mood journal, personal diary and charting tool. It will help you discover causes of your ups and downs, and get surprising insights into yourself!  -- Google Play/Apple Store
 
 
 
