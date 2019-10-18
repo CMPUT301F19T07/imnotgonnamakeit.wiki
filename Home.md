@@ -7,7 +7,7 @@
   2. [User Story Rationales](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/User-Story-Rationale)
 * [User Interface Mockup and StoryBoard](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/User-Interface-Mockup-and-StoryBoard)
 * [Object-Oriented Analysis (UML)](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/Object-Oriented-Analysis-(UML))
-* [Glossary and Information Sources](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/Glossary-and-Information-Resource)
+* [Glossary and Information Sources](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/Glossary-and-Information-Resources)
 
 
 <br/><br/><br/><br/>
