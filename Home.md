@@ -3,8 +3,7 @@
 
 **Project Part 2 Requirement**
 * User Interface Mockup and StoryBoard
-* Glossary
-* Information Sources
-* License
+* Glossary and Information Sources
+
 
 
