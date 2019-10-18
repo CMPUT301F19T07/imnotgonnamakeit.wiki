@@ -4,7 +4,7 @@ US 01.01.01
 <br/>As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional reason, and optional social situation **in order to keep track of my mood history and be able to look back and see what I felt at what time, where I was, and with who.**
 
 US 01.02.01
-<br/>As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view **because I want the app I use to be visually appealing and easy to understand and use**.
+<br/>As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view **because I want to be able to easily distinguish between different moods**.
 
 US 01.03.01
 <br/>As a participant, I want to view a given mood event and all its available details **because I want to visit past moods and remember the details associated with each Mood I felt.**
