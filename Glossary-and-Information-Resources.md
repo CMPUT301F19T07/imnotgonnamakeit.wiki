@@ -1,6 +1,12 @@
 # Glossary
 * **Action Menu**: Menu that contains Show Map and Sort and can be accessed from the dot icon in the top right corner of the screen after logging in.
-* **Emotional State**: A display of how the user is feeling and is chosen by the user from a limited set of emotions (displayed via emoticons). This is a mandatory field. 
+* **Emotional State**: A display of how the user is feeling and is chosen by the user from a limited set of emotions (displayed via emoticons). This is a mandatory field. The emotion options are anger, disgust, happiness, fear, suprise, sadness and are described below. 
+* * **Anger**: a state of hostility and antagonism towards others. 
+* * **Disgust**: a state of distastefulness due to unpleasant taste, sight, or smell.
+* * **Fear**: a state of alertness and in survival-mode. 
+* * **Happiness**: a state of relaxation and joy, overall a pleasant emotional state.
+* * **Sadness**: a state of disappointment and grief, overall a dampened emotional state. 
+* * **Surprise**: a brief state of alertness due to being startled or facing something unexpected. 
 * **Follower**:  A user account that is following the current user. 
 * **Followee**: A user account that the current user is following.
 * **Followee Moods**: A list of the most current moods of all the user’s followees. Followees: A list of a user’s followees.
@@ -23,6 +29,7 @@
 Useful Reference:
 * [CMPUT301F18T07/TheIrisProject](https://github.com/CMPUT301F18T07/TheIrisProject)
 * [CMPUT301F17T29/HabitUp](https://github.com/CMPUT301F17T29/HabitUp)
+* [The 6 Types of Basic Emotions and Their Effect on Human Behavior](https://www.verywellmind.com/an-overview-of-the-types-of-emotions-4163976)
 * This info will be updated as the progress of this project
 
 Competitive Product(s):
