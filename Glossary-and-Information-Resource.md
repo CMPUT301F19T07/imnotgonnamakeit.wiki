@@ -42,4 +42,4 @@ Competitive Product(s):
 
 
 `imnotgonnamakeit: tracking your moods, and sharing with your friends!`
-`Copyright (C) 2019 Xiaole Zeng, Rehab El-Hajj,Jungu Liu, Davina Kam, Christian Lo, Yuning Guo`
+<br/>`Copyright (C) 2019 Xiaole Zeng, Rehab El-Hajj,Jungu Liu, Davina Kam, Christian Lo, Yuning Guo`
