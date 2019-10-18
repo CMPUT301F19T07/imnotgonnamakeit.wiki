@@ -1,13 +1,3 @@
-# License
-imnotgonnamakeit: tracking your moods, and sharing with your friends!
-<br/>Copyright (C) 2019  CMPUT301F19T07
-
-This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
-
-This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License along with this program.  If not, see <https://www.gnu.org/licenses/>.
-
 # Glossary
 * **User**: A person who uses the application. Each user has a unique username and email required when they sign up.
 * **Mood**: A collection of fields which together describe how the user is currently feeling. A Mood consists of the current date and time, mandatory emotional state, and optional addition of a reason, social state, Mood Location and Mood Photo.  
@@ -39,6 +29,15 @@ Competitive Product(s):
 * [iMoodJournal](https://www.imoodjournal.com/)
 > This beautiful app is an ultimate mood journal, personal diary and charting tool. It will help you discover causes of your ups and downs, and get surprising insights into yourself!  -- Google Play/Apple Store
 
+# License
+imnotgonnamakeit: tracking your moods, and sharing with your friends!
+<br/>Copyright (C) 2019  CMPUT301F19T07
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
 
 ``imnotgonnamakeit: tracking your moods, and sharing with your friends!``
