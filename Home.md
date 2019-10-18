@@ -2,9 +2,9 @@
 * This home page will be updated as the progress of this project
 
 **Project Part 2 Requirement**
-* [Backlog]
-> [Board]
-> [User Story Rationales](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/User-Story-Rationale)
+* Backlog
+  1. [Board](https://github.com/CMPUT301F19T07/imnotgonnamakeit/projects/1)
+  2. [User Story Rationales](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/User-Story-Rationale)
 * [User Interface Mockup and StoryBoard](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/User-Interface-Mockup-and-StoryBoard)
 * [Glossary and Information Sources](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/Glossary-and-Information-Resource)
 
