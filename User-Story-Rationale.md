@@ -44,7 +44,7 @@ US 04.02.01
 ### Mood Following and Sharing
 
 US 05.01.01
-<br/>As a participant, I want to ask another participant to follow their most recent mood event **because I want to know how the people I am following are feeling recently.** 
+<br/>As a participant, I want to ask another participant to follow their most recent mood event **because I want to know how the people I am following have been feeling recently.** 
 
 US 05.02.01
 <br/>As a participant, I want to grant another participant permission to follow my most recent mood event **because I want to share my moods with certain people.**
