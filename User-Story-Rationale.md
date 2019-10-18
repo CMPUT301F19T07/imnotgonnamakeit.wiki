@@ -39,7 +39,7 @@ US 04.01.01
 <br/>As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first) **because I want to see how I have felt recently in comparison to the past.**
 
 US 04.02.01
-<br/>As a participant, I want to filter my mood history list to show only mood events with a particular emotional state **so that I can be aware of and track the types of time, date, details, locations, and social situations related to that particular mood.**
+<br/>As a participant, I want to filter my mood history list to show only mood events with a particular emotional state **so that I can be aware of and track the time, date, details, locations, and social situations related to that particular mood.**
 
 ### Mood Following and Sharing
 
