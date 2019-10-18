@@ -4,7 +4,7 @@
 **Project Part 2 Requirement**
 * User Story Rationale
 * User Interface Mockup and StoryBoard
-* Glossary and Information Sources
+* [Glossary and Information Sources](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/Glossary-and-Information-Resource)
 
 
 
