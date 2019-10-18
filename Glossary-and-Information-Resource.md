@@ -1,4 +1,4 @@
-***Glossary***
+# ***Glossary***
 User: A person who uses the application. Each user has a unique username and email required when they sign up. 
 Mood: A collection of fields which together describe how the user is currently feeling. A Mood consists of the current date and time, mandatory emotional state, and optional addition of a reason, social state, Mood Location and Mood Photo.  
 Emotional State: A display of how the user is feeling and is chosen by the user from a limited set of emotions (displayed via emoticons). This is a mandatory field. 
