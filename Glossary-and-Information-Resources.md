@@ -4,8 +4,8 @@
 * * **Anger**: a state of hostility and antagonism towards others. 
 * * **Disgust**: a state of distastefulness due to unpleasant taste, sight, or smell.
 * * **Fear**: a state of alertness and in survival-mode. 
-* * **Happiness**: a state of relaxation and joy, overall a pleasant emotional state.
-* * **Sadness**: a state of disappointment and grief, overall a dampened emotional state. 
+* * **Happiness**: a state of relaxation, joy and overall pleasantness.
+* * **Sadness**: a state of disappointment and grief, overall this is a dampened emotional state. 
 * * **Surprise**: a brief state of alertness due to being startled or facing something unexpected. 
 * **Follower**:  A user account that is following the current user. 
 * **Followee**: A user account that the current user is following.
