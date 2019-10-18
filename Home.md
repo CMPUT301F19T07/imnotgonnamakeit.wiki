@@ -10,6 +10,6 @@
 * [Glossary and Information Sources](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/Glossary-and-Information-Resource)
 
 
-
+<br/><br/><br/><br/>
 `imnotgonnamakeit: tracking your moods, and sharing with your friends!`
 <br/>`Copyright (C) 2019 Xiaole Zeng, Rehab El-Hajj,Jungu Liu, Davina Kam, Christian Lo, Yuning Guo`
