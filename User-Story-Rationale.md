@@ -7,7 +7,7 @@ US 01.02.01
 <br/>As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view **because I want to be able to easily distinguish between different moods**.
 
 US 01.03.01
-<br/>As a participant, I want to view a given mood event and all its available details **because I want to visit past moods and remember the details associated with each Mood I felt.**
+<br/>As a participant, I want to view a given mood event and all its available details **because I want to visit past moods and remember the details associated with each mood I felt.**
 
 US 01.04.01
 <br/>As a participant, I want to edit the details of a given mood event of mine **because I want to be able to change the details of my mood if I change my mind about how I felt.** 
