@@ -1,6 +1,16 @@
+# License
+imnotgonnamakeit: tracking your moods, and sharing with your friends!
+ Copyright (C) 2019  CMPUT301F19T07
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
 # Glossary
-* User: A person who uses the application. Each user has a unique username and email required when they sign up.
-* Mood: A collection of fields which together describe how the user is currently feeling. A Mood consists of the current date and time, mandatory emotional state, and optional addition of a reason, social state, Mood Location and Mood Photo.  
+* **User**: A person who uses the application. Each user has a unique username and email required when they sign up.
+* **Mood**: A collection of fields which together describe how the user is currently feeling. A Mood consists of the current date and time, mandatory emotional state, and optional addition of a reason, social state, Mood Location and Mood Photo.  
 * Emotional State: A display of how the user is feeling and is chosen by the user from a limited set of emotions (displayed via emoticons). This is a mandatory field. 
 * Reason: The user’s reasoning for why they feel a particular emotional state. This is an optional field. 
 * Social State: The type of social situation the user is/was in when they felt the emotional state. The social state is selected from a list of generic options presented to the user. This is an optional state. 
@@ -17,17 +27,6 @@
 * User Profile: The main page for each user containing the data associated with said user. This includes their MoodList and username. Users are allowed to modify details in this page.
 * Sign In: the process of signing in an existing account with their unique Username and Password. Once they sign in successfully, they can access their stored information.
 * Sign Up: the process of creating a new User Account. Once User sign Up, User can Sign In. 
-
-
-# License
-imnotgonnamakeit: tracking your moods, and sharing with your friends!
- Copyright (C) 2019  CMPUT301F19T07
-
-This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
-
-This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
 
 # Information
