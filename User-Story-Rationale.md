@@ -63,3 +63,6 @@ US 06.02.01
 US 06.03.01
 <br/>As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my mood following list (that have locations) **because I want to quickly see where the people I follow experience certain moods.**
 
+<br/><br/><br/><br/>
+`imnotgonnamakeit: tracking your moods, and sharing with your friends!`
+<br/>`Copyright (C) 2019 Xiaole Zeng, Rehab El-Hajj,Jungu Liu, Davina Kam, Christian Lo, Yuning Guo`
