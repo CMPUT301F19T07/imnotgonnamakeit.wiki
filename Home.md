@@ -2,12 +2,24 @@
 * This home page will be updated as the progress of this project
 
 **PROJECT PART 3 REQUIREMENTS**
-* Backlog
-  1. [Board](https://github.com/CMPUT301F19T07/imnotgonnamakeit/projects/1)
-  2. [User Story Rationales](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/User-Story-Rationale)
-* Updated UML
-* Updated Mock ups 
-* Sprint Planning and Reviews (track which user stories are done)
+1. Addressing TA Feedback:
+    *  Integrate the issues' titles with the actual user story. --> rename the issues's title
+    * 
+    * 
+2. Code Base of Prototype:
+   
+3. Code Documentation:
+4. [Test Cases](https://github.com/CMPUT301F19T07/imnotgonnamakeit/tree/master/feelslikemonday/app/src):
+    * Model tests in test/
+    * `TODO`: Provide intent tests for the requirements you have done. 
+    * DAO tests in androidTest/
+5. Object-Oriented Analysis: Updated UML
+6. Product Backlog
+    * [Board](https://github.com/CMPUT301F19T07/imnotgonnamakeit/projects/1)
+    * [User Story Rationales](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/User-Story-Rationale)
+7. User Interface Mockup and StoryBoard: Updated Mock ups 
+8. Sprint Planning and Reviews (track which user stories are done)
+9. Demonstration:
 
 **PROJECT PART 2 REQUIREMENTS**
 * Backlog
