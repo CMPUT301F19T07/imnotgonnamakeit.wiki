@@ -13,11 +13,11 @@
     * Model tests in test/
     * `TODO`: Provide intent tests for the requirements you have done. 
     * DAO tests in androidTest/
-5. Object-Oriented Analysis: Updated UML
+5. Object-Oriented Analysis: `Chris` Updated UML
 6. Product Backlog
     * [Board](https://github.com/CMPUT301F19T07/imnotgonnamakeit/projects/1)
     * [User Story Rationales](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/User-Story-Rationale)
-7. User Interface Mockup and StoryBoard: Updated Mock ups 
+7. User Interface Mockup and StoryBoard: `Dkm` Updated Mock ups 
 8. Sprint Planning and Reviews (track which user stories are done)
 9. Demonstration:
 
