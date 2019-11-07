@@ -20,6 +20,7 @@
 7. User Interface Mockup and StoryBoard: `Dkm` Updated Mock ups 
 8. Sprint Planning and Reviews (track which user stories are done)
 9. Demonstration:
+    * demo with TA: November 21, 2019 
 
 **PROJECT PART 2 REQUIREMENTS**
 * Backlog
