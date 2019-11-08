@@ -18,7 +18,7 @@
     * [Board](https://github.com/CMPUT301F19T07/imnotgonnamakeit/projects/1)
     * [User Story Rationales](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/User-Story-Rationale)
 7. User Interface Mockup and StoryBoard: `Dkm` Updated Mock ups 
-8. Sprint Planning and Reviews (track which user stories are done)
+8. Sprint Planning and Reviews ([track which user stories are done](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/Track-User-Stories))
 9. Demonstration:
     * demo with TA: November 21, 2019 
 
