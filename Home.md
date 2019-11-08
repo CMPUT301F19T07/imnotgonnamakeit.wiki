@@ -12,11 +12,11 @@
 4. Test Cases: Click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/tree/master/feelslikemonday/app/src/androidTest/java/com/example/feelslikemonday)
     * Model tests in test/ 
     * DAO tests and Functional tests are in androidTest/
-5. Object-Oriented Analysis: `Chris` Updated UML
+5. Object-Oriented Analysis: click here
 6. Product Backlog
     * [Board](https://github.com/CMPUT301F19T07/imnotgonnamakeit/projects/1)
     * [User Story Rationales](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/User-Story-Rationale)
-7. User Interface Mockup and StoryBoard: `Dkm` Updated Mock ups 
+7. User Interface Mockup and StoryBoard: click here
 8. Sprint Planning and Reviews ([track which user stories are done](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/Track-User-Stories))
 9. Demonstration:
     * demo with TA: November 21, 2019 
