@@ -1,5 +1,7 @@
 ## User stories which are done are bolded and explained beneath each one:
 
+### 12/17 User Stories are bolded (~70%) 
+
 ### Moods
 
 _**US 01.01.01**_
