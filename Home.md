@@ -8,7 +8,7 @@
     * Remove user story descriptions within mockup 
 2. Code Base of Prototype: click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/tree/master/feelslikemonday)
    
-3. Code Documentation: click [here]()
+3. Code Documentation Javadoc: click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/tree/master/feelslikemonday/app/javadoc)
 4. Test Cases: Click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/tree/master/feelslikemonday/app/src/androidTest/java/com/example/feelslikemonday)
     * Model tests in test/ 
     * DAO tests and Functional tests are in androidTest/
