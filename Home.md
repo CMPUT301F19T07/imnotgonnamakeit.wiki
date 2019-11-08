@@ -6,9 +6,9 @@
     * Integrate user stories into [issues](https://github.com/CMPUT301F19T07/imnotgonnamakeit/issues) 
     * Add DAO superclass for UML
     * Remove user story descriptions within mockup 
-2. Code Base of Prototype:
+2. Code Base of Prototype: click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/tree/master/feelslikemonday)
    
-3. Code Documentation:
+3. Code Documentation: click [here]()
 4. [Test Cases](https://github.com/CMPUT301F19T07/imnotgonnamakeit/tree/master/feelslikemonday/app/src):
     * Model tests in test/
     * `TODO`: Provide intent tests for the requirements you have done. 
