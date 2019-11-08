@@ -9,10 +9,11 @@
 2. Code Base of Prototype: click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/tree/master/feelslikemonday)
    
 3. Code Documentation: click [here]()
-4. [Test Cases](https://github.com/CMPUT301F19T07/imnotgonnamakeit/tree/master/feelslikemonday/app/src):
+4. Test Cases: Click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/tree/master/feelslikemonday/app/src/androidTest/java/com/example/feelslikemonday)
     * Model tests in test/
     * `TODO`: Provide intent tests for the requirements you have done. 
     * DAO tests in androidTest/
+    * UI tests in androidTest/
 5. Object-Oriented Analysis: `Chris` Updated UML
 6. Product Backlog
     * [Board](https://github.com/CMPUT301F19T07/imnotgonnamakeit/projects/1)
