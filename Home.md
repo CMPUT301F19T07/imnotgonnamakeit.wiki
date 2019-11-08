@@ -3,9 +3,9 @@
 
 **PROJECT PART 3 REQUIREMENTS**
 1. Addressing TA Feedback:
-    *  Integrate the issues' titles with the actual user story. --> rename the issues's title
-    * 
-    * 
+    * Integrate user stories into [issues](https://github.com/CMPUT301F19T07/imnotgonnamakeit/issues) 
+    * Add DAO superclass for UML
+    * Remove user story descriptions within mockup 
 2. Code Base of Prototype:
    
 3. Code Documentation:
