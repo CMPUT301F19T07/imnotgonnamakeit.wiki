@@ -12,7 +12,7 @@
 4. Test Cases: Click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/tree/master/feelslikemonday/app/src/androidTest/java/com/example/feelslikemonday)
     * Model tests in test/ 
     * DAO tests and Functional tests are in androidTest/
-5. Object-Oriented Analysis: click here
+5. Object-Oriented Analysis: click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/Object-Oriented-Analysis-(UML))
 6. Product Backlog
     * [Board](https://github.com/CMPUT301F19T07/imnotgonnamakeit/projects/1)
     * [User Story Rationales](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/User-Story-Rationale)
