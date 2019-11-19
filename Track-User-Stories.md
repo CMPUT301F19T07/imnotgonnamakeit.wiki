@@ -11,7 +11,7 @@ _**US 01.01.01**_
 _**US 01.02.01**_
 <br/>**As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view**
 * This functionality is all done. The emojis are all on the listview and consistent. 
-* something we want to add is make each listview entry have a light colors background based on the mood 
+* we added a light colored background based on the mood 
 
 _**US 01.03.01**_
 <br/>**As a participant, I want to view a given mood event and all its available details**
