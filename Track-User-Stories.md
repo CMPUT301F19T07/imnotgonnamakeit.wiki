@@ -32,10 +32,10 @@ _**US 02.01.01**_
 <br/>**As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words)**
 * This is done. Can add reason up to 20 char and max 3 words. 
 
-_**US 02.02.01**_
-<br/>**As a participant, I want to express the reason why for a mood event using a photograph**
+_US 02.02.01_
+<br/>As a participant, I want to express the reason why for a mood event using a photograph
 * Can click add photo when adding or editing to take a photo on the camera which appears on screen.
-* Still Need to save photo to firebase and display it in the view screen. 
+* In progress, fixing bugs saving photos from camera and album. 
 
 _**US 02.03.01**_
 <br/>**As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd**
@@ -53,8 +53,9 @@ _**US 04.01.01**_
 <br/>**As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first)**
 * Mood history is sorted based on date and time already. complete. 
 
-US 04.02.01
+_US 04.02.01_
 <br/>As a participant, I want to filter my mood history list to show only mood events with a particular emotional state 
+* In progress. Filter functionality works but the action menu holding filter needs to be reformatted.
 
 ### Mood Following and Sharing
 
@@ -72,8 +73,9 @@ US 05.03.01
 
 ### Geolocation and Maps
 
-US 06.01.01
+**US 06.01.01**
 <br/>As a participant, I want to optionally attach my current location to a mood event 
+* Done. We have chosen not to display the location in the mood details because the location is just a set of coordinates which does not provide much useful information to the user.
 
 US 06.02.01
 <br/>As a participant, I want to see a map of the mood events (showing their emotional states) from my mood history list (that have locations) 
