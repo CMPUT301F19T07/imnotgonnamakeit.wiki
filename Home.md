@@ -1,6 +1,18 @@
 * Welcome to the imnotgonnamakeit wiki!
 * This home page will be updated as the progress of this project
 
+**PROJECT PART 4 REQUIREMENTS**
+1. Addressing TA Feedback:
+2. Code Base of Prototype:
+3. Code Documentation Javadoc:
+4. Test Cases:
+5. Object-Oriented Design:
+6. Product Backlog
+7. User Interface Mockup and StoryBoards: 
+8. Sprint Planning and Reviews
+9. Demonstration:
+    * demo presentation in the lab: December 5, 2019 
+
 **PROJECT PART 3 REQUIREMENTS**
 1. Addressing TA Feedback:
     * Integrate user stories into [issues](https://github.com/CMPUT301F19T07/imnotgonnamakeit/issues) 
