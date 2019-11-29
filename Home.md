@@ -12,7 +12,7 @@
 2. Code Base of Prototype: click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/tree/master/feelslikemonday)
 3. Code Documentation Javadoc: --- ADD LINK
 4. Test Cases: click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/tree/master/feelslikemonday/app/src/androidTest/java/com/example/feelslikemonday)
-5. Object-Oriented Design:  --- ADD LINK
+5. Object-Oriented Design: click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/Object-Oriented-Analysis-(UML))
 6. Product Backlog: click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/projects)
 7. User Interface Mockup and StoryBoards: click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/User-Interface-Mockup-and-StoryBoard)
 8. Sprint Planning and Reviews:
