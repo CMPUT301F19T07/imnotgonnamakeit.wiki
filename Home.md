@@ -2,19 +2,20 @@
 * This home page will be updated as the progress of this project
 
 **PROJECT PART 4 REQUIREMENTS**
-=
 
 1. Addressing TA Feedback:
-    * Change text leading to signup into a button
-    * Instructions when no moods exist  
+    * Change text leading to signup to be more clear
+    * Added Instructions when no moods exist on an empty home page  
     * change bright green colors to make the list colors more subtle 
-2. Code Base of Prototype:
-3. Code Documentation Javadoc:
-4. Test Cases:
-5. Object-Oriented Design:
-6. Product Backlog
+    * added more detailed javadoc to all the code 
+    * Made sure all current tests run and made more tests
+2. Code Base of Prototype: click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/tree/master/feelslikemonday)
+3. Code Documentation Javadoc: --- ADD LINK
+4. Test Cases: click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/tree/master/feelslikemonday/app/src/androidTest/java/com/example/feelslikemonday)
+5. Object-Oriented Design:  --- ADD LINK
+6. Product Backlog: click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/projects)
 7. User Interface Mockup and StoryBoards: click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/User-Interface-Mockup-and-StoryBoard)
-8. Sprint Planning and Reviews
+8. Sprint Planning and Reviews: --- ADD LINK
 9. Demonstration:
     * demo presentation in the lab: December 5, 2019 
 
