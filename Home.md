@@ -7,6 +7,7 @@
 1. Addressing TA Feedback:
     * Change text leading to signup into a button
     * Instructions when no moods exist  
+    * change bright green colors to make the list colors more subtle 
 2. Code Base of Prototype:
 3. Code Documentation Javadoc:
 4. Test Cases:
