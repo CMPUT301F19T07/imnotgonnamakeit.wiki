@@ -30,8 +30,8 @@ _**US 02.01.01**_
 <br/>**As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words)**
 * This is done. Can add reason up to 20 char and max 3 words. 
 
-_US 02.02.01_
-<br/>As a participant, I want to express the reason why for a mood event using a photograph
+**_US 02.02.01_**
+<br/>**As a participant, I want to express the reason why for a mood event using a photograph**
 * Can click add photo when adding or editing to take a photo on the camera which appears on screen.
 * In progress, fixing bugs saving photos from camera and album. 
 
@@ -51,8 +51,8 @@ _**US 04.01.01**_
 <br/>**As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first)**
 * Mood history is sorted based on date and time already. complete. 
 
-_US 04.02.01_
-<br/>As a participant, I want to filter my mood history list to show only mood events with a particular emotional state 
+**_US 04.02.01_**
+<br/>**As a participant, I want to filter my mood history list to show only mood events with a particular emotional state**
 * In progress. Filter functionality works but the action menu holding filter needs to be reformatted.
 
 ### Mood Following and Sharing
@@ -66,20 +66,20 @@ _**US 05.02.01**_
 <br/>**As a participant, I want to grant another participant permission to follow my most recent mood event**
 * This is done. Can accept request from another user. 
 
-US 05.03.01
-<br/>As a participant, I want to view as a list the most recent mood events of the other participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first) 
+**US 05.03.01**
+<br/>**As a participant, I want to view as a list the most recent mood events of the other participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first)**
 
 ### Geolocation and Maps
 
 **US 06.01.01**
-<br/>As a participant, I want to optionally attach my current location to a mood event 
+<br/>**As a participant, I want to optionally attach my current location to a mood event**
 * Done. We have chosen not to display the location in the mood details because the location is just a set of coordinates which does not provide much useful information to the user.
 
-US 06.02.01
-<br/>As a participant, I want to see a map of the mood events (showing their emotional states) from my mood history list (that have locations) 
+**US 06.02.01**
+<br/>**As a participant, I want to see a map of the mood events (showing their emotional states) from my mood history list (that have locations)**
 
-US 06.03.01
-<br/>As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my mood following list (that have locations) 
+**US 06.03.01**
+<br/>**As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my mood following list (that have locations)**
 
 <br/><br/><br/><br/>
 `imnotgonnamakeit: tracking your moods, and sharing with your friends!`
