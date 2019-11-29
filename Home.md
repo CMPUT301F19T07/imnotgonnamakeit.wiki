@@ -15,7 +15,11 @@
 5. Object-Oriented Design:  --- ADD LINK
 6. Product Backlog: click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/projects)
 7. User Interface Mockup and StoryBoards: click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/User-Interface-Mockup-and-StoryBoard)
-8. Sprint Planning and Reviews: --- ADD LINK
+8. Sprint Planning and Reviews:
+    * We met with our TA every week for sprint meetings 
+    * We meet twice a week as a team 
+    * The backlog tracks who is doing what tasks 
+    * This page tracks what user stories have been completed: click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/Track-User-Stories)
 9. Demonstration:
     * demo presentation in the lab: December 5, 2019 
 
