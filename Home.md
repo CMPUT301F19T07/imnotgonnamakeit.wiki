@@ -10,7 +10,7 @@
     * Added more detailed javadoc to all the code 
     * Made sure all current tests run and made more tests
 2. Code Base of Prototype: click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/tree/master/feelslikemonday)
-3. Code Documentation Javadoc: --- ADD LINK
+3. Code Documentation Javadoc: click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/tree/master/feelslikemonday/app/javadoc)
 4. Test Cases: click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/tree/master/feelslikemonday/app/src/androidTest/java/com/example/feelslikemonday)
 5. Object-Oriented Design: click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/Object-Oriented-Analysis-(UML))
 6. Product Backlog: click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/projects)
