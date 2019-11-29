@@ -13,7 +13,7 @@
 4. Test Cases:
 5. Object-Oriented Design:
 6. Product Backlog
-7. User Interface Mockup and StoryBoards: 
+7. User Interface Mockup and StoryBoards: click [here](https://github.com/CMPUT301F19T07/imnotgonnamakeit/wiki/User-Interface-Mockup-and-StoryBoard)
 8. Sprint Planning and Reviews
 9. Demonstration:
     * demo presentation in the lab: December 5, 2019 
